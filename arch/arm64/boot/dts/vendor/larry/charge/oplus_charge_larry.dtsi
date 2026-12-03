@@ -237,8 +237,8 @@
 			 */
 			pd,source-pdo-size = <1>;
 			pd,source-pdo-data = <0x00019032>;
-			pd,sink-pdo-size = <1>;
-			pd,sink-pdo-data = <0x000190c8>;
+			pd,sink-pdo-size = <2>;
+			pd,sink-pdo-data = <0x000190c8 0x0002d0c8>;
 
 			/*
 			 * No DP, host + device
@@ -1193,7 +1193,7 @@
 		pinctrl-7 = <&qupv3_se9_2uart_sleep>;
 
 		qcom,input_current_charger_ma = <2000>;
-		qcom,pd_input_current_charger_ma = <1500>;
+		qcom,pd_input_current_charger_ma = <2000>;
 		qcom,qc_input_current_charger_ma = <1500>;
 		qcom,input_current_usb_ma = <500>;
 		qcom,input_current_cdp_ma = <1500>;
@@ -1202,9 +1202,9 @@
 
 		qcom,led_warm_bat_decidegc = <350>;
 		qcom,led_high_bat_decidegc = <370>;
-		qcom,input_current_led_ma = <1200>;
-		qcom,input_current_led_ma_high = <1200>;
-		qcom,input_current_led_ma_warm = <1500>;
+		qcom,input_current_led_ma = <1500>;
+		qcom,input_current_led_ma_high = <1500>;
+		qcom,input_current_led_ma_warm = <1750>;
 		qcom,input_current_led_ma_normal = <2000>;
 
 		qcom,vooc_temp_bat_normal_decidegc = <350>;
